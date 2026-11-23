@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MyApp.BusinessApi/MyApp.BusinessApi.csproj" />
+  <Project Path="MyApp.Data/MyApp.Data.csproj" />
+  <Project Path="MyApp.Desktop/MyApp.Desktop.csproj" />
+</Solution>
