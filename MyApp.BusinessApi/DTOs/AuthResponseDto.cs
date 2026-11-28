@@ -1,5 +1,4 @@
-﻿
-namespace MyApp.BusinessApi.DTOs;
+﻿namespace MyApp.BusinessApi.DTOs;
 
 public class AuthResponseDto
 {
